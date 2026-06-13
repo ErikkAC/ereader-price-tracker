@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "name": "Kindle (básico) 16GB Verde Matcha",
+      "url": "https://www.pccomponentes.com/kindle-libro-electronico-6-16gb-con-publicidad-verde-matcha"
+    },
+    {
+      "name": "Kindle Paperwhite 16GB Negro",
+      "url": "https://www.pccomponentes.com/kindle-paperwhite-libro-electronico-7-16gb-con-publicidad-negro"
+    },
+    {
+      "name": "Kindle Paperwhite Signature Edition 32GB Negro",
+      "url": "https://www.pccomponentes.com/kindle-paperwhite-signature-edition-libro-electronico-7-32gb-negro-metalizado"
+    },
+    {
+      "name": "PocketBook InkPad 4 32GB Plata",
+      "url": "https://www.pccomponentes.com/pocketbook-inkpad-4-ereader-7-8-32gb-plata"
+    }
+  ],
+  "thresholds": {
+    "near_min_pct": 0.02,
+    "drop_vs_avg_pct": 0.10,
+    "avg_window_days": 30
+  }
+}
